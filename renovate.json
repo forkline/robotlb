@@ -63,7 +63,7 @@
       ],
       "automerge": true,
       "automergeType": "pr",
-      "platformAutomerge": false,
+      "platformAutomerge": true,
       "ignoreTests": false,
       "minimumReleaseAge": "14 days"
     },
@@ -97,7 +97,7 @@
       ],
       "automerge": true,
       "automergeType": "pr",
-      "platformAutomerge": false,
+      "platformAutomerge": true,
       "ignoreTests": false,
       "minimumReleaseAge": "14 days"
     },
